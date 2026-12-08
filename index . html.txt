@@ -1,0 +1,39 @@
+<button class="enlarge-btn" id="openCertBtn2" type="button">&#8599; Click to enlarge</button>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Information -->
+<section id="contact">
+  <h2 class="section-title">&#128199; Contact Information</h2>
+
+  <div class="stack-gap">
+    <div class="card">
+      <div class="icon-box" style="margin-bottom: 14px;">&#9993;</div>
+      <h3>Work Email</h3>
+      <div class="contact-value" id="emailText">asmaa13200888@gmail.com</div>
+      <div class="contact-actions">
+        <a class="btn btn-primary btn-sm" href="mailto:asmaa13200888@gmail.com">Send Email</a>
+        <button class="btn btn-secondary btn-sm" id="copyEmailBtn" type="button">&#128203; Copy</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="icon-box" style="margin-bottom: 14px;">GH</div>
+      <h3>GitHub</h3>
+      <div class="contact-value">github.com/asmaa-ibraheem448</div>
+      <a class="btn btn-outline-full btn-sm" href="https://github.com/asmaa-ibraheem448" target="_blank" rel="noopener noreferrer">
+        Visit GitHub &#8599;
+      </a>
+    </div>
+
+    <div class="card">
+      <div class="icon-box" style="margin-bottom: 14px;">in</div>
+      <h3>LinkedIn</h3>
+      <div class="contact-value">Asmaa Ibrahim</div>
+      <a class="btn btn-outline-full btn-sm" href="https://www.linkedin.com/in/asmaa-lbrahim-0bb46a438" target="_blank" rel="noopener noreferrer">
+        Connect on LinkedIn &#8599;
+      </a>
+    </div>
+  </div>
+</section>
