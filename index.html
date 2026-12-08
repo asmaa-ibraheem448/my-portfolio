@@ -719,6 +719,105 @@ document.addEventListener("keydown", (event) => {
     </script>
 </body>
 </html>
+<!-- Projects -->
+<section id="projects">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Projects</span>
+      <h2 class="section-title">Academic &amp; Technical Projects</h2>
+      <p class="section-subtitle">
+        Hands-on projects developed across embedded systems, hardware basics, and core programming.
+      </p>
+    </div>
+
+    <div class="projects-grid">
+      <article class="card project-card">
+        <span class="project-meta">Physics &amp; Embedded Systems</span>
+        <h3>Smart Plant Irrigation System</h3>
+        <p>
+          Automated irrigation using Arduino UNO, soil moisture sensor, relay, and pump programmed in C++.
+        </p>
+        <div class="project-tags">
+          <span>Arduino UNO</span>
+          <span>C++</span>
+          <span>Sensors &amp; Relay</span>
+        </div>
+        <a href="https://github.com/asmaa-ibraheem448" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub &rarr;</a>
+      </article>
+      <article class="card project-card">
+        <span class="project-meta">Computer Science &bull; In Progress</span>
+        <h3>Intro to Programming Project</h3>
+        <p>
+          Software application applying core programming and problem-solving.
+        </p>
+        <div class="project-tags">
+          <span>C++</span>
+          <span>Problem Solving</span>
+          <span>In Progress</span>
+        </div>
+        <a href="https://github.com/asmaa-ibraheem448" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub &rarr;</a>
+      </article>
+      </div>
+  </div>
+</section>
+
+<style>
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 20px;
+  }
+
+  .project-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .project-meta {
+    font-size: 0.85rem;
+    color: #b5a4ff;
+    font-weight: 500;
+  }
+
+  .project-card h3 {
+    margin: 0;
+    font-size: 1.2rem;
+  }
+
+  .project-card p {
+    margin: 0;
+    line-height: 1.6;
+    opacity: 0.9;
+  }
+  .project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 6px;
+  }
+
+  .project-tags span {
+    font-size: 0.8rem;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(139, 111, 248, 0.16);
+    border: 1px solid rgba(139, 111, 248, 0.35);
+  }
+
+  .project-link {
+    display: inline-block;
+    margin-top: 6px;
+    color: #b5a4ff;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .project-link:hover {
+    text-decoration: underline;
+  }
+</style>
 
   
     
